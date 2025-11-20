@@ -1,0 +1,73 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : MyDesign
+Version: T-2022.03-SP4
+Date   : Sun Feb 23 17:06:24 2025
+****************************************
+
+Operating Conditions: slow   Library: NangateOpenCellLibrary_PDKv1_2_v2008_10_slow_nldm
+Wire Load Model Mode: top
+
+  Startpoint: tb__dut__sram_result_read_data[17]
+              (input port clocked by clk)
+  Endpoint: accum_result_reg[31]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  input external delay                                  0.6580     0.6580 r
+  tb__dut__sram_result_read_data[17] (in)               0.2693     0.9273 r
+  U3550/Z (CLKBUF_X3)                                   0.4383     1.3656 r
+  U3558/Z (XOR2_X1)                                     0.5557     1.9213 r
+  U3559/ZN (INV_X1)                                     0.0793     2.0006 f
+  U1720/ZN (OR2_X1)                                     0.4550     2.4556 f
+  U3997/ZN (OAI21_X1)                                   0.2856     2.7412 r
+  U3998/Z (XOR2_X1)                                     0.1759     2.9172 f
+  U4111/CO (FA_X1)                                      0.5131     3.4302 f
+  U4090/CO (FA_X1)                                      0.5360     3.9663 f
+  U4098/CO (FA_X1)                                      0.6017     4.5680 f
+  U4099/CO (FA_X1)                                      0.5360     5.1040 f
+  U4087/S (FA_X1)                                       0.8496     5.9537 r
+  U4089/S (FA_X1)                                       0.6701     6.6238 f
+  U4361/ZN (NAND2_X1)                                   0.1540     6.7777 r
+  U1874/ZN (INV_X1)                                     0.0583     6.8360 f
+  U4362/ZN (AOI21_X1)                                   0.3954     7.2314 r
+  U4364/ZN (OAI21_X1)                                   0.1445     7.3759 f
+  U1662/ZN (AOI21_X2)                                   0.3252     7.7011 r
+  U4468/ZN (OAI21_X1)                                   0.1246     7.8256 f
+  U4570/ZN (NAND2_X1)                                   0.1216     7.9472 r
+  U4577/ZN (NAND3_X1)                                   0.1278     8.0750 f
+  U1878/ZN (INV_X1)                                     0.1024     8.1774 r
+  U4604/ZN (OR2_X1)                                     0.1293     8.3067 r
+  U4611/ZN (NAND2_X1)                                   0.0756     8.3823 f
+  U4615/ZN (NAND2_X1)                                   0.1138     8.4961 r
+  U4617/ZN (NAND2_X1)                                   0.0880     8.5842 f
+  U4618/Z (XOR2_X1)                                     0.3792     8.9634 f
+  U1565/ZN (AOI222_X2)                                  0.5823     9.5457 r
+  U1579/ZN (INV_X2)                                     0.0622     9.6080 f
+  accum_result_reg[31]/D (DFF_X1)                       0.0000     9.6080 f
+  data arrival time                                                9.6080
+
+  clock clk (rise edge)                                10.0000    10.0000
+  clock network delay (ideal)                           0.0000    10.0000
+  clock uncertainty                                    -0.0500     9.9500
+  accum_result_reg[31]/CK (DFF_X1)                      0.0000     9.9500 r
+  library setup time                                   -0.3283     9.6217
+  data required time                                               9.6217
+  --------------------------------------------------------------------------
+  data required time                                               9.6217
+  data arrival time                                               -9.6080
+  --------------------------------------------------------------------------
+  slack (MET)                                                      0.0137
+
+
+1
